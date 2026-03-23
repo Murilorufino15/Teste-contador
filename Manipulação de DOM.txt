@@ -1,0 +1,16 @@
+Manipulação de DOM
+DOM -> Document Object Model
+
+Principais métodos de seleção no DOM
+
+	getElemenByid -> Serve para selecionar um elemento pelo seu ID.
+	
+	querySelector -> Serve para selecionar o 1 elemento que corresponde a um celetor CSS.
+	
+	querySelectorALL -> Serve para selecionar TODOS os elemento que corresponde ao seletor. (lista)
+
+
+#  --> ID
+.  --> CLASS
+
+UL -> lista não ordenada
